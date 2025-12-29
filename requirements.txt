@@ -1,0 +1,4 @@
+mcp[cli]
+sentence-transformers
+faiss-cpu
+tinydb

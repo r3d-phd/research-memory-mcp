@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "research-memory": {
+      "transport": "stdio",
+      "command": "/home/ubuntu/research_memory_mcp/venv/bin/python",
+      "args": [
+        "/home/ubuntu/research_memory_mcp/server.py"
+      ],
+      "env": {}
+    }
+  }
+}
